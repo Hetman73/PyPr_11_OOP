@@ -40,6 +40,9 @@ python -m src.utils
 ### Тесты
 pytest
 
+## Сдача ДЗ
+- Pull Request: develop → main
+
 
 
 
