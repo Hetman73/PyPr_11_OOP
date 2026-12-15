@@ -8,7 +8,7 @@
 ## Структура 
 
 ```PyPr_11_OOP/
-├── data/
+├├── data/
 │   └── products.json       # исходные данные
 ├── src/
 │   ├── __init__.py
@@ -18,7 +18,8 @@
 │   └── main.py             # точка входа
 └── tests/
     ├── test_product.py
-    └── test_category.py
+    ├── test_category.py
+    └── test_utils.py       
 ```
 
 
