@@ -44,7 +44,7 @@ pytest
 
 
 ### Покрытие тестами
-![Отчет о покрытии](./docs/images/coverage.png)
+![Отчет о покрытии](./docs/images/coverage_100.png)
 
 
 
