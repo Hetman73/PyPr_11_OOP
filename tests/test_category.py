@@ -1,4 +1,5 @@
 from src.category import Category
+from src.product import Product
 
 def test_category_initialization(first_category):
     """Тест корректности инициализации объектов класса Category."""
@@ -20,3 +21,24 @@ def test_category_count(first_category):
     """Тест подсчета количества категорий (category_count)."""
     # После создания одной категории счетчик должен быть равен 1
     assert Category.category_count == 1
+
+
+def test_add_product_increases_list(first_category, first_product):
+    """add_product добавляет товар в категорию."""
+    # создаём новый товар, чтобы не дублировать
+    new_product = Product("Xiaomi", "Флагман", 90000.0, 3)
+    first_category.add_product(new_product)
+    assert new_product.name in first_category.products
+
+def test_add_product_increases_product_count(first_category):
+    """add_product увеличивает счётчик product_count на 1."""
+    before = Category.product_count
+    first_category.add_product(Product("Xiaomi", "Флагман", 90000.0, 3))
+    assert Category.product_count == before + 1
+
+
+def test_products_property_returns_string(first_category):
+    """Свойство products возвращает строку."""
+    assert isinstance(first_category.products, str)
+
+
